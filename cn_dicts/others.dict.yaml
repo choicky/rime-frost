@@ -5076,3 +5076,233 @@ sort: by_weight
 
 # 2026-11-25 补：用户指定
 工作树	gong zuo shu	0
+
+# 2026-11-26 新增：知乎热榜缺词（4 词）
+拉爆	la bao	0
+日娱	ri yu	0
+鱼灯	yu deng	0
+回以	hui yi	0
+
+# 2026-11-27 新增：知乎热榜缺词（4 词）
+神七	shen qi	0
+登子	deng zi	0
+简文	jian wen	0
+蜡牌	la pai	0
+
+# 2026-11-28 新增：知乎热榜缺词（7 词）
+注气	zhu qi	0
+光凝术	guang ning shu	0
+融脸	rong lian	0
+畸高	ji gao	0
+连阳	lian yang	0
+食安	shi an	0
+贝普若韦生	bei pu ruo wei sheng	0
+
+# 2026-11-29 新增：知乎热榜缺词（5 词）
+变灯	bian deng	0
+首辆	shou liang	0
+四者	si zhe	0
+同责	tong ze	0
+跨城	kua cheng	0
+
+# 2026-11-30 新增：知乎热榜缺词（13 词）
+劳育	lao yu	0
+办院	ban yuan	0
+宝武	bao wu	0
+拉皇	la huang	0
+爆屏	bao ping	0
+待转	dai zhuan	0
+俄剧	e ju	0
+套刻	tao ke	0
+灶盖	zao gai	0
+生断	sheng duan	0
+百模大战	bai mo da zhan	0
+鬼宅	gui zhai	0
+黑障	hei zhang	0
+
+# 2026-12-01 新增：知乎热榜缺词（7 词）
+签判	qian pan	0
+雅化	ya hua	0
+初仕	chu shi	0
+应证	ying zheng	0
+恶邻	e lin	0
+按实	an shi	0
+签书	qian shu	0
+
+# 2026-12-02 新增：知乎热榜缺词（20 词）
+家师	jia shi	0
+雷将	lei jiang	0
+云粉	yun fen	0
+下宾	xia bin	0
+主墓	zhu mu	0
+主棺	zhu guan	0
+主椁	zhu guo	0
+四帝	si di	0
+墨滴	mo di	0
+常存	chang cun	0
+批站	pi zhan	0
+报号	bao hao	0
+泵入	beng ru	0
+漆箱	qi xiang	0
+特请	te qing	0
+独属	du shu	0
+盗洞	dao dong	0
+致渴	zhi ke	0
+闭户	bi hu	0
+防呆	fang dai	0
+
+# 2026-12-02 补录：用户指定（5 词）
+孙割	sun ge	0
+混币器	hun bi qi	0
+混币	hun bi	0
+萌宝	meng bao	0
+细纲	xi gang	0
+
+# 2026-12-02 新增：ethereum.org 中文站缺词（107 词）
+链下	lian xia	0
+链外	lian wai	0
+主网	zhu wang	0
+主链	zhu lian	0
+父链	fu lian	0
+根链	gen lian	0
+多链	duo lian	0
+链头	lian tou	0
+叔块	shu kuai	0
+废块	fei kuai	0
+出块	chu kuai	0
+逐块	zhu kuai	0
+双签	shuang qian	0
+盲签	mang qian	0
+下溢	xia yi	0
+零层	ling ceng	0
+卷叠	juan die	0
+喂价	wei jia	0
+模幂	mo mi	0
+元币	yuan bi	0
+标头	biao tou	0
+吉瓦	ji wa	0
+负碳	fu tan	0
+跨层	kua ceng	0
+芬尼	fen ni	0
+原像	yuan xiang	0
+黑入	hei ru	0
+端序	duan xu	0
+大端序	da duan xu	0
+小端序	xiao duan xu	0
+说明符	shuo ming fu	0
+质押者	zhi ya zhe	0
+质押池	zhi ya chi	0
+梦幻体育	meng huan ti yu	0
+一层网络	yi ceng wang luo	0
+独立质押	du li zhi ya	0
+联合质押	lian he zhi ya	0
+跨链桥	kua lian qiao	0
+包含列表	bao han lie biao	0
+分叉选择	fen cha xuan ze	0
+提款地址	ti kuan di zhi	0
+提款凭证	ti kuan ping zheng	0
+提款密钥	ti kuan mi yao	0
+提款请求	ti kuan qing qiu	0
+抗审查性	kang shen cha xing	0
+无须信任	wu xu xin ren	0
+欺诈证明	qi zha zheng ming	0
+密码短语	mi ma duan yu	0
+有效余额	you xiao yu e	0
+见证数据	jian zheng shu ju	0
+默克尔树	mo ke er shu	0
+授权额度	shou quan e du	0
+非同质化	fei tong zhi hua	0
+区块生产	qu kuai sheng chan	0
+斑点空间	ban dian kong jian	0
+权威证明	quan wei zheng ming	0
+归档节点	gui dang jie dian	0
+信任假设	xin ren jia she	0
+弱主观性	ruo zhu guan xing	0
+引导节点	yin dao jie dian	0
+沃克尔树	wo ke er shu	0
+诈骗代币	zha pian dai bi	0
+漏洞赏金	lou dong shang jin	0
+隐形地址	yin xing di zhi	0
+外围合约	wai wei he yue	0
+执行负载	zhi xing fu zai	0
+费用市场	fei yong shi chang	0
+怠工泄漏	dai gong xie lou	0
+乐观汇总	le guan hui zong	0
+攻击向量	gong ji xiang liang	0
+边缘情况	bian yuan qing kuang	0
+无效化器	wu xiao hua qi	0
+社交图谱	she jiao tu pu	0
+恢复短语	hui fu duan yu	0
+双重支付	shuang chong zhi fu	0
+状态过期	zhuang tai guo qi	0
+女巫攻击	nv wu gong ji	0
+碳信用额	tan xin yong e	0
+瞬态存储	shun tai cun chu	0
+钻石模式	zuan shi mo shi	0
+广义索引	guang yi suo yin	0
+流言传播	liu yan chuan bo	0
+事前重组	shi qian chong zu	0
+事后重组	shi hou chong zu	0
+雪崩攻击	xue beng gong ji	0
+跳转目标	tiao zhuan mu biao	0
+去信任化	qu xin ren hua	0
+丹克分片	dan ke fen pian	0
+登昆升级	deng kun sheng ji	0
+伦敦升级	lun dun sheng ji	0
+箭形冰川	jian xing bing chuan	0
+缪尔冰川	miu er bing chuan	0
+佩克特拉	pei ke te la	0
+弗萨卡	fu sa ka	0
+登昆	deng kun	0
+德内布	de nei bu	0
+尤尼斯瓦普	you ni si wa pu	0
+切恩林克	qie en lin ke	0
+埃基德纳	ai ji de na	0
+莱特豪斯	lai te hao si	0
+尼姆巴斯	ni mu ba si	0
+普莱斯姆	pu lai si mu	0
+洛德斯塔	luo de si ta	0
+泰库	tai ku	0
+贝苏	bei su	0
+埃里贡	ai li gong	0
+奈瑟曼德	nai se man de	0
+
+# 2026-12-02 补录：用户指定（2 词）
+多签	duo qian	0
+小端	xiao duan	0
+
+# 2026-12-03 新增：知乎热词（7 词）
+结球期	jie qiu qi	0
+营养体	ying yang ti	0
+书末	shu mo	0
+双班	shuang ban	0
+后斗	hou dou	0
+后锁	hou suo	0
+迪子	di zi	0
+
+# 2026-12-03 补录：用户指定（1 词）
+蓝牌	lan pai	0
+
+# 2026-12-04 新增：知乎热榜缺词（12 词）
+渤健	bo jian	0
+梯瓦	ti wa	0
+美光	mei guang	0
+神帖	shen tie	0
+明算科	ming suan ke	0
+楼王	lou wang	0
+朝方	chao fang	0
+电压钳	dian ya qian	0
+垫图	dian tu	0
+追视	zhui shi	0
+撞图	zhuang tu	0
+俄叙	e xu	0
+
+# 2026-12-05 新增：知乎热榜缺词（8 词）
+阳神	yang shen	0
+家马	jia ma	0
+厌童	yan tong	0
+涉核	she he	0
+首堆	shou dui	0
+拖期	tuo qi	0
+森永	sen yong	0
+后蹄	hou ti	0
